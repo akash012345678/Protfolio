@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg" cx="62%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#1b150b"/>
+      <stop offset="52%" stop-color="#0b0b0b"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5E6B7" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F5E6B7" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="hub" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="55%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#755916"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#D4AF37" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="870" cy="310" r="360" fill="url(#spot)"/>
+
+  <!-- Left Column: Academic Paper Cards -->
+  <g transform="translate(56, 76)">
+    <rect width="404" height="224" rx="18" fill="#101010" fill-opacity="0.92" stroke="#D4AF37" stroke-opacity="0.34" stroke-width="1.2"/>
+    <rect x="24" y="24" width="136" height="26" rx="13" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="92" y="41" text-anchor="middle" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">RESEARCH PAPER #01</text>
+    <text x="378" y="41" text-anchor="end" fill="#D4AF37" font-family="ui-monospace, monospace" font-size="12" font-weight="700">FAISS 0.94</text>
+    <text x="24" y="82" fill="#F5F5F5" font-family="Georgia, serif" font-size="18" font-weight="700">Sparse Attention Architectures</text>
+    <rect x="24" y="102" width="332" height="7" rx="3.5" fill="url(#goldLine)"/>
+    <rect x="24" y="120" width="286" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="24" y="138" width="314" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="24" y="156" width="230" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.10"/>
+    <line x1="24" y1="184" x2="380" y2="184" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="24" y="205" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">Concepts Extracted: 42</text>
+    <text x="380" y="205" text-anchor="end" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="11">Sentence-BERT</text>
+  </g>
+
+  <g transform="translate(76, 326)">
+    <rect width="404" height="200" rx="18" fill="#101010" fill-opacity="0.92" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.2"/>
+    <rect x="24" y="24" width="142" height="26" rx="13" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="95" y="41" text-anchor="middle" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">QUALITY AUDIT #02</text>
+    <text x="378" y="41" text-anchor="end" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">VERIFIED</text>
+    <text x="24" y="80" fill="#F5F5F5" font-family="Georgia, serif" font-size="18" font-weight="700">Cross-Domain Evaluation Gap</text>
+    <rect x="24" y="100" width="310" height="7" rx="3.5" fill="url(#goldLine)"/>
+    <rect x="24" y="118" width="346" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.14"/>
+    <rect x="24" y="136" width="260" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.10"/>
+    <text x="24" y="176" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">Manuscript &amp; Experiment Tracking</text>
+  </g>
+
+  <!-- Bottom Left Metrics Strip -->
+  <g transform="translate(56, 554)">
+    <rect width="424" height="96" rx="18" fill="#101010" fill-opacity="0.94" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+    <text x="28" y="46" fill="#F5E6B7" font-family="Georgia, serif" font-size="28" font-weight="700">1,240+</text>
+    <text x="28" y="70" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">CONCEPTS</text>
+    <text x="174" y="46" fill="#D4AF37" font-family="Georgia, serif" font-size="28" font-weight="700">38</text>
+    <text x="174" y="70" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">GAPS FOUND</text>
+    <text x="294" y="46" fill="#F5F5F5" font-family="Georgia, serif" font-size="28" font-weight="700">96.4%</text>
+    <text x="294" y="70" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">GROUNDED</text>
+  </g>
+
+  <!-- Right Panel: NetworkX Knowledge Graph -->
+  <g transform="translate(518, 66)">
+    <rect width="706" height="584" rx="24" fill="#0d0d0d" fill-opacity="0.94" stroke="#D4AF37" stroke-opacity="0.36" stroke-width="1.4"/>
+    <!-- Search / Graph Header -->
+    <rect x="26" y="24" width="654" height="52" rx="14" fill="#070707" stroke="#D4AF37" stroke-opacity="0.35"/>
+    <circle cx="50" cy="50" r="6" fill="#D4AF37" filter="url(#glow)"/>
+    <text x="70" y="55" fill="#E5E5E5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">NetworkX Knowledge Graph • Semantic Gap Synthesis</text>
+    <rect x="530" y="35" width="136" height="30" rx="15" fill="#D4AF37"/>
+    <text x="598" y="54" text-anchor="middle" fill="#050505" font-family="ui-monospace, monospace" font-size="11" font-weight="800">GAP DISCOVERED</text>
+
+    <!-- Graph Edges -->
+    <g stroke="#D4AF37" stroke-opacity="0.45" stroke-width="2">
+      <line x1="340" y1="325" x2="145" y2="175"/>
+      <line x1="340" y1="325" x2="545" y2="175"/>
+      <line x1="340" y1="325" x2="135" y2="465"/>
+      <line x1="340" y1="325" x2="555" y2="470"/>
+      <line x1="340" y1="325" x2="340" y2="145"/>
+      <line x1="145" y1="175" x2="340" y2="145"/>
+      <line x1="545" y1="175" x2="340" y2="145"/>
+      <line x1="145" y1="175" x2="135" y2="465"/>
+      <line x1="545" y1="175" x2="555" y2="470"/>
+    </g>
+
+    <!-- Highlighted Gap Discovery Edge -->
+    <line x1="340" y1="325" x2="565" y2="320" stroke="#FFF4D0" stroke-width="3.2" stroke-dasharray="8 6" filter="url(#glow)"/>
+
+    <!-- Central Core Node -->
+    <circle cx="340" cy="325" r="56" fill="#D4AF37" fill-opacity="0.10" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="340" cy="325" r="28" fill="url(#hub)" filter="url(#glow)"/>
+    <text x="340" y="405" text-anchor="middle" fill="#F5E6B7" font-family="Georgia, serif" font-size="15" font-weight="700">Research Synthesis</text>
+
+    <!-- Surrounding Concept Nodes -->
+    <g>
+      <circle cx="145" cy="175" r="24" fill="#14120d" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="145" cy="175" r="8" fill="#F5E6B7"/>
+      <text x="145" y="218" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Algorithms</text>
+    </g>
+    <g>
+      <circle cx="340" cy="145" r="22" fill="#14120d" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="340" cy="145" r="7" fill="#D4AF37"/>
+      <text x="340" y="112" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Methodologies</text>
+    </g>
+    <g>
+      <circle cx="545" cy="175" r="24" fill="#14120d" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="545" cy="175" r="8" fill="#F5E6B7"/>
+      <text x="545" y="218" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Datasets</text>
+    </g>
+    <g>
+      <circle cx="135" cy="465" r="22" fill="#14120d" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="135" cy="465" r="7" fill="#D4AF37"/>
+      <text x="135" y="508" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Benchmarks</text>
+    </g>
+    <g>
+      <circle cx="555" cy="470" r="22" fill="#14120d" stroke="#D4AF37" stroke-width="2"/>
+      <circle cx="555" cy="470" r="7" fill="#D4AF37"/>
+      <text x="555" y="512" text-anchor="middle" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Research Tasks</text>
+    </g>
+
+    <!-- Discovered Evidence Gap Node -->
+    <g>
+      <circle cx="565" cy="320" r="38" fill="#F5E6B7" fill-opacity="0.14" stroke="#F5E6B7" stroke-width="2" stroke-dasharray="6 4"/>
+      <circle cx="565" cy="320" r="15" fill="#FFF4D0" filter="url(#glow)"/>
+      <text x="565" y="378" text-anchor="middle" fill="#FFD76A" font-family="ui-monospace, monospace" font-size="13" font-weight="700">Evidence Gap</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#1b150b"/>
+      <stop offset="55%" stop-color="#090909"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <pattern id="grid3" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#D4AF37" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="glow3" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg3)"/>
+  <rect width="1280" height="720" fill="url(#grid3)"/>
+
+  <!-- Main Portal Container -->
+  <g transform="translate(64, 54)">
+    <rect width="1152" height="612" rx="26" fill="#0e0e0e" fill-opacity="0.96" stroke="#D4AF37" stroke-opacity="0.36" stroke-width="1.4"/>
+
+    <!-- Sidebar -->
+    <rect x="24" y="24" width="246" height="564" rx="18" fill="#080808" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="48" y="68" fill="#F5E6B7" font-family="Georgia, serif" font-size="22" font-weight="800">CarePortal</text>
+    <text x="48" y="88" fill="#D4AF37" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.4">MERN HEALTHCARE</text>
+
+    <rect x="40" y="118" width="214" height="44" rx="12" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-opacity="0.5"/>
+    <text x="58" y="145" fill="#F5E6B7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Appointments</text>
+    <text x="58" y="194" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="14">Patient Records</text>
+    <text x="58" y="240" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="14">Diagnostics &amp; Vitals</text>
+    <text x="58" y="286" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="14">Doctor Roster</text>
+
+    <!-- JWT Shield Card -->
+    <rect x="40" y="474" width="214" height="90" rx="14" fill="#17130a" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <path d="M 66 496 L 80 502 L 80 515 C 80 524 74 530 66 534 C 58 530 52 524 52 515 L 52 502 Z" fill="#D4AF37" fill-opacity="0.22" stroke="#F5E6B7" stroke-width="1.6"/>
+    <text x="92" y="514" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">JWT SECURED</text>
+    <text x="54" y="548" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="12">Role-Based Access Control</text>
+
+    <!-- Main Right Area -->
+    <text x="304" y="60" fill="#D4AF37" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.6">CLINICAL WORKFLOW</text>
+    <text x="304" y="92" fill="#F5F5F5" font-family="Georgia, serif" font-size="28" font-weight="700">Patient &amp; Appointment Dashboard</text>
+    <rect x="926" y="48" width="196" height="32" rx="16" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.48"/>
+    <text x="1024" y="69" text-anchor="middle" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">REST API • ENCRYPTED</text>
+
+    <!-- 3 Summary KPI Cards -->
+    <g transform="translate(304, 122)">
+      <rect width="260" height="114" rx="16" fill="#090909" stroke="#D4AF37" stroke-opacity="0.26"/>
+      <text x="22" y="34" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">APPOINTMENTS TODAY</text>
+      <text x="22" y="84" fill="#F5E6B7" font-family="Georgia, serif" font-size="40" font-weight="800">42</text>
+    </g>
+    <g transform="translate(584, 122)">
+      <rect width="260" height="114" rx="16" fill="#090909" stroke="#D4AF37" stroke-opacity="0.26"/>
+      <text x="22" y="34" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">PATIENT RECORDS</text>
+      <text x="22" y="84" fill="#F5F5F5" font-family="Georgia, serif" font-size="40" font-weight="800">1,860</text>
+    </g>
+    <g transform="translate(864, 122)">
+      <rect width="258" height="114" rx="16" fill="#090909" stroke="#D4AF37" stroke-opacity="0.26"/>
+      <text x="22" y="34" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">DATA INTEGRITY</text>
+      <text x="22" y="84" fill="#D4AF37" font-family="Georgia, serif" font-size="40" font-weight="800">99.9%</text>
+    </g>
+
+    <!-- Lower Left: Scheduled Consultations -->
+    <g transform="translate(304, 260)">
+      <rect width="466" height="328" rx="18" fill="#090909" stroke="#FFFFFF" stroke-opacity="0.08"/>
+      <text x="24" y="38" fill="#F5E6B7" font-family="Georgia, serif" font-size="18" font-weight="700">Scheduled Consultations</text>
+
+      <rect x="22" y="62" width="422" height="68" rx="14" fill="#141414" stroke="#D4AF37" stroke-opacity="0.25"/>
+      <text x="40" y="92" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">09:30 AM • Cardiology Consultation</text>
+      <text x="40" y="114" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">Record #PT-4092</text>
+      <text x="424" y="102" text-anchor="end" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CONFIRMED</text>
+
+      <rect x="22" y="146" width="422" height="68" rx="14" fill="#141414" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <text x="40" y="176" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">11:15 AM • Diagnostic Review</text>
+      <text x="40" y="198" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">Record #PT-4108</text>
+      <text x="424" y="186" text-anchor="end" fill="#D4AF37" font-family="ui-monospace, monospace" font-size="12" font-weight="700">IN QUEUE</text>
+
+      <rect x="22" y="230" width="422" height="68" rx="14" fill="#141414" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <text x="40" y="260" fill="#F5F5F5" font-family="system-ui, sans-serif" font-size="14" font-weight="600">02:00 PM • Digital Prescription</text>
+      <text x="40" y="282" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11">Record #PT-4119</text>
+      <text x="424" y="270" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="12">SCHEDULED</text>
+    </g>
+
+    <!-- Lower Right: Live ECG & MongoDB Telemetry -->
+    <g transform="translate(794, 260)">
+      <rect width="328" height="328" rx="18" fill="#090909" stroke="#D4AF37" stroke-opacity="0.28"/>
+      <text x="24" y="38" fill="#F5E6B7" font-family="Georgia, serif" font-size="18" font-weight="700">Vitals &amp; Record Sync</text>
+
+      <path d="M 24 176 L 78 176 L 94 148 L 110 202 L 128 112 L 146 226 L 164 166 L 184 176 L 236 176 L 252 150 L 268 198 L 284 128 L 304 176" fill="none" stroke="#D4AF37" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow3)"/>
+
+      <rect x="24" y="248" width="280" height="54" rx="12" fill="#141414" stroke="#FFFFFF" stroke-opacity="0.06"/>
+      <text x="40" y="280" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="12">MongoDB Synced</text>
+      <text x="288" y="280" text-anchor="end" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="13" font-weight="700">74 BPM</text>
+    </g>
+  </g>
+</svg>

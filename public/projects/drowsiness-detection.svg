@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="bg2" cx="38%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#1a150c"/>
+      <stop offset="55%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <radialGradient id="faceLight" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#F5E6B7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid2" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#D4AF37" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="glow2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg2)"/>
+  <rect width="1280" height="720" fill="url(#grid2)"/>
+
+  <!-- Left: Vehicle Cabin Camera Feed -->
+  <g transform="translate(56, 56)">
+    <rect width="736" height="608" rx="24" fill="#090909" stroke="#D4AF37" stroke-opacity="0.42" stroke-width="1.5"/>
+    <ellipse cx="368" cy="245" rx="200" ry="200" fill="url(#faceLight)"/>
+
+    <!-- Dashboard & Steering Wheel Silhouette -->
+    <path d="M 110 608 A 258 210 0 0 1 626 608" fill="none" stroke="#181818" stroke-width="32"/>
+    <path d="M 110 608 A 258 210 0 0 1 626 608" fill="none" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="2"/>
+    <line x1="168" y1="530" x2="295" y2="570" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round"/>
+    <line x1="568" y1="530" x2="441" y2="570" stroke="#1b1b1b" stroke-width="20" stroke-linecap="round"/>
+
+    <!-- Driver Shoulders & Head -->
+    <path d="M 178 556 C 192 428 268 380 368 380 C 468 380 544 428 558 556 Z" fill="#131313" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.5"/>
+    <ellipse cx="368" cy="236" rx="94" ry="120" fill="#181510" stroke="#F5E6B7" stroke-opacity="0.45" stroke-width="1.8"/>
+
+    <!-- MediaPipe Face Mesh Polygon & Landmarks -->
+    <g stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1.2" fill="none">
+      <polygon points="368,132 308,168 290,236 315,310 368,346 421,310 446,236 428,168"/>
+      <polyline points="308,168 368,200 428,168"/>
+      <polyline points="290,236 368,258 446,236"/>
+      <polyline points="368,132 368,346"/>
+      <polyline points="315,310 368,292 421,310"/>
+      <polyline points="308,168 290,236 368,258 446,236 428,168"/>
+    </g>
+
+    <!-- Eye Aspect Ratio (EAR) Tracking Reticles -->
+    <g filter="url(#glow2)">
+      <rect x="299" y="200" width="48" height="26" rx="6" fill="#D4AF37" fill-opacity="0.10" stroke="#FFD76A" stroke-width="2"/>
+      <ellipse cx="323" cy="213" rx="15" ry="5" fill="none" stroke="#FFF4D0" stroke-width="1.6"/>
+      <circle cx="323" cy="213" r="2.6" fill="#FFD76A"/>
+
+      <rect x="389" y="200" width="48" height="26" rx="6" fill="#D4AF37" fill-opacity="0.10" stroke="#FFD76A" stroke-width="2"/>
+      <ellipse cx="413" cy="213" rx="15" ry="5" fill="none" stroke="#FFF4D0" stroke-width="1.6"/>
+      <circle cx="413" cy="213" r="2.6" fill="#FFD76A"/>
+    </g>
+
+    <!-- Landmark Dots -->
+    <g fill="#F5E6B7">
+      <circle cx="368" cy="132" r="3.2"/><circle cx="308" cy="168" r="3"/><circle cx="428" cy="168" r="3"/>
+      <circle cx="290" cy="236" r="3"/><circle cx="446" cy="236" r="3"/><circle cx="368" cy="258" r="3.2"/>
+      <circle cx="315" cy="310" r="3"/><circle cx="421" cy="310" r="3"/><circle cx="368" cy="346" r="3.2"/>
+    </g>
+
+    <!-- Camera Corner Reticles -->
+    <g stroke="#D4AF37" stroke-width="3" fill="none">
+      <path d="M 28 62 L 28 28 L 62 28"/>
+      <path d="M 674 28 L 708 28 L 708 62"/>
+      <path d="M 28 546 L 28 580 L 62 580"/>
+      <path d="M 674 580 L 708 580 L 708 546"/>
+    </g>
+
+    <rect x="48" y="34" width="234" height="30" rx="15" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.5"/>
+    <text x="165" y="53" text-anchor="middle" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">MEDIAPIPE FACE MESH • LIVE</text>
+    <text x="48" y="572" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="12">468 Facial Landmarks</text>
+    <text x="688" y="572" text-anchor="end" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="12">OpenCV Stream • 30 FPS</text>
+  </g>
+
+  <!-- Right: EAR Telemetry & Alert Panel -->
+  <g transform="translate(822, 56)">
+    <rect width="402" height="608" rx="24" fill="#101010" fill-opacity="0.94" stroke="#D4AF37" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="28" y="32" width="206" height="28" rx="14" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="131" y="50" text-anchor="middle" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">DRIVER SAFETY TELEMETRY</text>
+    <text x="28" y="98" fill="#F5F5F5" font-family="Georgia, serif" font-size="26" font-weight="700">Eye Aspect Ratio</text>
+
+    <!-- Metric Box -->
+    <rect x="28" y="130" width="346" height="218" rx="18" fill="#080808" stroke="#D4AF37" stroke-opacity="0.28"/>
+    <text x="50" y="164" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.2">LIVE EAR SCORE</text>
+    <text x="50" y="216" fill="#F5E6B7" font-family="Georgia, serif" font-size="48" font-weight="800">0.19</text>
+    <text x="165" y="212" fill="#FFD76A" font-family="ui-monospace, monospace" font-size="13" font-weight="700">THRESHOLD 0.25</text>
+
+    <line x1="50" y1="278" x2="352" y2="278" stroke="#D4AF37" stroke-opacity="0.38" stroke-dasharray="6 5"/>
+    <polyline points="50,254 92,252 132,255 170,253 206,304 252,310 302,306 352,302" fill="none" stroke="#F5E6B7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow2)"/>
+
+    <!-- Alert Box -->
+    <rect x="28" y="376" width="346" height="122" rx="18" fill="#231a0b" stroke="#F5E6B7" stroke-opacity="0.6" stroke-width="1.4"/>
+    <circle cx="54" cy="414" r="7" fill="#FFD76A" filter="url(#glow2)"/>
+    <text x="72" y="419" fill="#F5E6B7" font-family="ui-monospace, monospace" font-size="13" font-weight="700">DROWSINESS ALERT ACTIVE</text>
+    <text x="50" y="454" fill="#E5E5E5" font-family="system-ui, sans-serif" font-size="14">Prolonged eye closure detected.</text>
+    <text x="50" y="476" fill="#A8A8A8" font-family="system-ui, sans-serif" font-size="13">Real-time audio alarm triggered.</text>
+
+    <line x1="28" y1="538" x2="374" y2="538" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="28" y="572" fill="#A8A8A8" font-family="ui-monospace, monospace" font-size="12">Latency: 14 ms</text>
+    <text x="374" y="572" text-anchor="end" fill="#D4AF37" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Python + OpenCV</text>
+  </g>
+</svg>
